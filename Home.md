@@ -2,7 +2,7 @@
 
 ## Basics / Setup
 
-#### `net_init([Real optionalTimeout, Boolean optionalBlocking)`
+#### `net_init([Real optionalTimeout, Boolean optionalBlocking])`
 
 Initializes Patchwire-GM. Run this before any other script for networking.
 
