@@ -14,7 +14,7 @@ A successful connection fires a `"connected"` event. A failed connection fires a
 
 Connects to the given server/port. Upon a successful connection, a `"connected"` command is received.
 
-#### `net_cmd_resolve()`
+#### `net_resolve()`
 
 Run this function in your networking controller's `Async - Networking` event to enable networking.
 
@@ -44,7 +44,11 @@ This event is fired when a successful connection is made.
 
 #### `disconnected`
 
-This event is fired when the client is disconnected from the server.
+This event is fired when the client is disconnected gracefully from the server.
+
+#### `dropped`
+
+This event is fired when the client is abruptly or errantly disconnected from the server.
 
 #### `connectFailed`
 
@@ -65,11 +69,3 @@ The underlying network socket that Patchwire is listening on.
 #### `global.patchwire_netHandlerMap`
 
 The ds_map that contains all the handlers for networking events.
-
-## Internal functionality
-
-> **NOTE**: These are for internal use, and should probably never be used otherwise
-
-#### `net_handle_command()`
-
-#### `net_cmd_parse()`
