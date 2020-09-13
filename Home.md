@@ -20,9 +20,9 @@ Run this function in your networking controller's `Async - Networking` event to 
 
 ## Receiving Commands
 
-#### `net_cmd_add_handler(String CommandType, Script HandlerScript)`
+#### `net_cmd_add_handler(String CommandType, Function HandlerFunction)`
 
-Adds a command handler to Patchwire-GM which will run when the given command type is received. The script is passed a `ds_map` of the incoming data.
+Adds a command handler to Patchwire-GM which will run when the given command type is received. The function is passed a `ds_map` of the incoming data.
 
 > **NOTE**: Your handler scripts do not need to clean up the data `ds_map`. Patchwire handles this for you.
 
